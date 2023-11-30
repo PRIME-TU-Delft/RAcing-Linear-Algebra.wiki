@@ -1,0 +1,1 @@
+This page specifies how we **expect** teachers/students/other users to use our application.
