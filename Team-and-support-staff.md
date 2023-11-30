@@ -6,6 +6,7 @@ Which support staff is/was involved in this project and for what?
 - Game designers
 - ...
 
+### List of team & support staff
 
 | Name | Role | E-mail address |
 | ---- | ---- | -------------- |
