@@ -1,1 +1,2 @@
-When is this application ready for use in lectures.
+# Requirements for use in lectures
+This page should contain a general description and a checklist that indicate what the status of the project should be before it can be used in any lecture. Software development is never done, so these requirements should just 
