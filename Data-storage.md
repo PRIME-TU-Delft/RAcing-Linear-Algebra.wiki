@@ -1,0 +1,1 @@
+Where is the data stored for this application and how is it used?
