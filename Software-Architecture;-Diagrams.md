@@ -1,0 +1,1 @@
+Mostly diagrams that illustrate how the application is composed and which packages are used in which part of the application. What languages are used for the different parts? Where are the different parts deployed?
