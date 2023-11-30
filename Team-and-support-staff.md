@@ -14,4 +14,6 @@ Which support staff is/was involved in this project and for what?
 | Boris Pavić | Developer | b.pavic@student.tudelft.nl |
 | Konstantinos Stergiou | Developer | k.stergiou@student.tudelft.nl |
 | Jarno Berger | Developer | j.berger@student.tudelft.nl |
+| Yanzhi Chen | Ex-developer | y.chen-116@student.tudelft.nl |
+| Dorian Erhan | Ex-developer | d.erhan@student.tudelft.nl |
 | Marvin | Consultant | M.L.Soetanto@tudelft.nl |
