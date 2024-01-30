@@ -1,7 +1,7 @@
 # Requirements for use in lectures
 The development of RAcing Linear Algebra has been divided into two distinct phases which serve as an indicator of its completeness. These are the following:
 
-## Phase 1
+### Phase 1
 - [ ] Complete the "settings" functionality of the game, to give the lecturer more control over each play session. These include parameters such as individual round duration, the ordering of rounds(topic) so that they can be played in a specific sequence, possibly adjusting difficulty, etc.
 - [ ] Finishing the Lecturer screen (the screen projected by the lecturer to the classroom, where the race occurs). This includes finalizing the race lap implementation of the game and adjusting the ghost trains to use specific coloration to make them more distinct.
 - [ ] Finishing the Player screen (the screen seen by the students on their device, where questions that need to be solved to make race progress are shown). This includes adding a time bar, adjusting the styling of the questions and answers used, and adding a minimap that mirrors the state of the race, which is shown in detail on the Lecturer screen.
@@ -11,7 +11,7 @@ Phase 1 is thus outlined to contain the main, basic functionality of the game so
 
 It is scheduled for completion by Q4 of the academic year 2023/2024. A pilot/test session will be necessary to get input and see how it performs.
 
-## Phase 2
+### Phase 2
 - [ ] Improving the "settings". Adding more features or polishing existing ones, based on feedback and requests from the lecturers.
 - [ ] Adding different maps to the game to increase the variability and uniqueness of each game session. Ideally, make an automated algorithm that generates maps before the start of a round.
 - [ ] Introduce different themes to the game. This will include adding (or polishing) themes such as boats and rockets, to better align with the aesthetic of individual faculties at TU Delft (such as the maritime engineering and aerospace faculties).
