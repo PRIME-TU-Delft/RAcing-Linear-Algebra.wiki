@@ -2,7 +2,6 @@
 The development of RAcing Linear Algebra has been divided into two distinct phases which serve as an indicator of its completeness. These are the following:
 
 ### Phase 1
-(***)
 - [ ] Complete the "settings" functionality of the game, to give the lecturer more control over each play session. These include parameters such as individual round duration, the ordering of rounds(topic) so that they can be played in a specific sequence, possibly adjusting difficulty, etc.
 - [ ] Finishing the Lecturer screen (the screen projected by the lecturer to the classroom, where the race occurs). This includes finalizing the race lap implementation of the game and adjusting the ghost trains to use specific coloration to make them more distinct.
 - [ ] Finishing the Player screen (the screen seen by the students on their device, where questions that need to be solved to make race progress are shown). This includes adding a time bar, adjusting the styling of the questions and answers used, and adding a minimap that mirrors the state of the race, which is shown in detail on the Lecturer screen.
